@@ -1,0 +1,126 @@
+/* ==============================
+   Figma 设计稿 - 页面布局样式
+   严格按照 Figma 像素值还原
+   ============================== */
+
+/* 页面容器：背景色 --background-color-grey，垂直排列两个卡片 */
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 40px;
+  min-height: 100vh;
+  background-color: var(--background-color-grey, #eee);
+  box-sizing: border-box;
+}
+
+/* 卡片：背景色 --background-color-white，内边距 40px */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+  padding: 40px;
+  background-color: var(--background-color-white, #fff);
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 690px;
+  margin: 0 auto;
+}
+
+/* 主题卡片只有一行，gap 不同 */
+.theme-card {
+  gap: 0;
+  padding: 40px;
+}
+
+/* 分组：介绍、Email */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.email-section {
+  gap: 24px;
+}
+
+/* 标题：32px，--text-heading */
+.heading {
+  font-family: 'PingFang SC', 'Noto Sans SC', sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: normal;
+  color: var(--text-heading, #000);
+  margin: 0;
+  padding: 0;
+}
+
+/* 正文：24px，--text-content */
+.body-text {
+  font-family: 'PingFang SC', 'Noto Sans SC', sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: normal;
+  color: var(--text-content, rgba(0, 0, 0, 0.8));
+  margin: 0;
+  padding: 0;
+}
+
+/* 输入框容器：--input-background，圆角16px，内边距24px */
+.input-box {
+  background-color: var(--input-background, #f4f4f4);
+  border-radius: 16px;
+  padding: 24px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* 输入框：透明背景，无边框，26px，--text-grey */
+.input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: 'PingFang SC', 'Noto Sans SC', sans-serif;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: normal;
+  color: var(--text-grey, rgba(0, 0, 0, 0.8));
+}
+
+.input::placeholder {
+  color: var(--text-grey, rgba(0, 0, 0, 0.8));
+}
+
+/* 记住我行：checkbox + 文字，gap 8px */
+.remember-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* 记住我文字：26px，--text-heading */
+.remember-label {
+  font-family: 'PingFang SC', 'Noto Sans SC', sans-serif;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: normal;
+  color: var(--text-heading, #000);
+  white-space: nowrap;
+}
+
+/* 主题切换行：dark文字 + Switch，两端对齐 */
+.theme-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.theme-label {
+  flex: 1;
+}

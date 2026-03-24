@@ -1,0 +1,58 @@
+/* ==============================
+   Figma Design Tokens
+   Light / Dark 模式 CSS 变量
+   ============================== */
+
+:root {
+  /* 文字颜色 */
+  --text-heading: #000000;
+  --text-content: rgba(0, 0, 0, 0.8);
+  --text-grey: rgba(0, 0, 0, 0.8);
+
+  /* 背景色 */
+  --background-color-white: #ffffff;
+  --background-color-grey: #eeeeee;
+
+  /* 输入框 */
+  --input-background: #f4f4f4;
+
+  /* 按钮 */
+  --button-background-normal: #3eceb6;
+  --button-background-press: #35b09c;
+
+  /* 图标/品牌色 */
+  --color-icon-brand: #3eceb6;
+  --color-icon-default2: #c5c5c5;
+  --color-icon-white: #ffffff;
+
+  /* 多选框 */
+  --checkbox-icon-selected: #3eceb6;
+  --checkbox-border: #c5c5c5;
+}
+
+:root.dark {
+  /* 文字颜色 */
+  --text-heading: #ffffff;
+  --text-content: rgba(255, 255, 255, 0.8);
+  --text-grey: rgba(255, 255, 255, 0.8);
+
+  /* 背景色 */
+  --background-color-white: #1c1c1e;
+  --background-color-grey: #000000;
+
+  /* 输入框 */
+  --input-background: #2c2c2e;
+
+  /* 按钮（品牌色不变） */
+  --button-background-normal: #3eceb6;
+  --button-background-press: #35b09c;
+
+  /* 图标/品牌色 */
+  --color-icon-brand: #3eceb6;
+  --color-icon-default2: #636366;
+  --color-icon-white: #ffffff;
+
+  /* 多选框 */
+  --checkbox-icon-selected: #3eceb6;
+  --checkbox-border: #636366;
+}
